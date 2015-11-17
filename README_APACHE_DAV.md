@@ -125,9 +125,9 @@ Using your favorite browser, click on the [sample link](http://localhost/DAV/) t
     DavDepthInfinity        on
     
     #
-    #  Disable the rewrite engine as it is known to interfere with DAV
+    #  Disable the rewrite engine if it interferes with /DAV repository (optionally uncomment)
     #
-    RewriteEngine           off
+    #RewriteEngine           off
 
     #
     #  Use basic authentication
