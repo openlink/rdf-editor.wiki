@@ -1,6 +1,6 @@
 # Installing a DAV repository on Apache
 
-## Instructions Centos 5.x and above
+## Instructions for Centos 5.x and above
 
 #### Install Apache
 ```shell
@@ -55,7 +55,7 @@ Using your favorite browser, click on the [sample link](http://localhost/DAV/) t
 
 ***
 
-## Instructions Ubuntu 14.04
+## Instructions for Debian and Ubuntu 12.04 and above
 
 #### Install Apache
 ```shell
